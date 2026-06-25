@@ -1,0 +1,137 @@
+# Python Simulation 02
+# Working with Data Types and Operators
+
+#getting the user input
+print()
+
+FirstName = input("Enter your first name: ") 
+MiddleName = input("Enter your middle name: ")
+LastName = input("Enter your last name: ")
+BachelorsDegree = input("Enter your program: ")
+print()
+print(FirstName)
+print(MiddleName)
+print(LastName)
+print("Hi, I am {FirstName},{MiddleName},{LastName}, I took a Bachelor's Degree of {BachelorsDegree}.")
+
+print("FirstInput:", FirstInput)
+print("MiddleInput:", MiddleInput)
+print("LastInput:", LastInput)
+
+
+#taking string then converting to int
+print()
+Age = int(input("Enter your age: "))
+year_level = int(input("Enter year level: "))
+Sum = Age + year_level
+print("Sum =", Sum , end="\n")
+
+#returning type from the input function
+print()
+print("Data Type of FirstInput is", type(FirstInput))
+IDNUM = input("Enter ID Number: ")
+print("ID Number data type is", type(IDNUM))
+Edad = int(input("Edad: "))
+print("Edad data type is", type(Edad))
+weight = float(input("Enter your Weight:"))
+print("Weight data type is", type(weight)) #46.8
+
+#identify class name or data types
+print()
+print(type(19))
+print(type(46.8))
+print(type("Kitchie"), end="\n")
+print(type(True))
+
+#exploring python's dynamic data types
+print()
+tuig = 2024
+timbang = 46.8
+Number_sa_ID = "20230281"
+Tinoud = True
+print(tuig, type(tuig), sep=" is a ")
+print(timbang, type(timbang), sep=" is a ")
+print(Number_sa_ID, type(Number_sa_ID), sep=" is a ")
+print(Tinoud, type(Tinoud), sep=" is a ")
+
+#working with the + operator
+print()
+K = 7
+A = 6
+B = 8
+print(K, " + ", A, "+", B, " = ", K+A+B)
+k = "Kitchie "
+a = "Awitan. "
+b = "Bersabal"
+print(k, " + ", a, "+", b, " = ", k+a+b)
+#print(k, " + ", K, " = ", k+K) #error
+
+#examining data types of mathematical operation
+print()
+
+Bmonth = 7
+Bday = 2
+B1 = Bmonth + Bday
+B2 = Bmonth - Bday
+B3 = Bmonth * Bday
+B4 = Bmonth / Bday
+B5 = Bmonth // Bday
+B6 = Bmonth % Bday
+B7 = Bmonth ** Bday
+print(Bmonth, type(Bmonth), Bday, type(Bday), sep="\n")
+print(Bmonth, "+", Bday, "=", B1, "is a", type(B1))
+print(Bmonth, "-", Bday, "=", B2, "is a", type(B2))
+print(Bmonth, "*", Bday, "=", B3, "is a", type(B3))
+print(Bmonth, "/", Bday, "=", B4, "is a", type(B4))
+print(Bmonth, "//", Bday, "=", B5, "is a", type(B5))
+print(Bmonth, "%", Bday, "=", B6, "is a", type(B6))
+print(Bmonth, "**", Bday, "=", B7, "is a", type(B7))
+
+#using a digit grouping symbol
+print()
+bd1 = 722005
+print("bd1 is equal to", bd1, type (bd1))
+bd2 = 7_2_2005
+print("bd2 is equal to", bd2, type(bd2))
+
+#identifying object's location
+print()
+hi = "hello"
+NescafeORIGINAL = "Jenalyn"
+herAge = "secret daw"
+guessnalang = 21
+print(hi, id(hi), sep=" ==> ")
+print(NescafeORIGINAL, id(NescafeORIGINAL), sep=" ==> ")
+print(herAge, id(herAge), sep=" ==> ")
+print(guessnalang, id(guessnalang), sep=" ==> ")
+
+#same literal value
+print()
+val1 = "Jenalyn"
+val2 = val1
+val3 = "Jen" + "alyn"
+print(val1, id(val1), sep=" is at ")
+print(val2, id(val2), sep=" is at ")
+print(val3, id(val3), sep=" is at ")
+
+
+#exploring the number systems
+print()
+BNS = 0b1101 #13
+print(BNS, "= 1101", type(BNS)) 
+ONS = 0o25 #21
+print(ONS, "= 0o25", type(ONS))
+HNS= 0xFF #255
+print(HNS, "= FF", type(HNS))
+
+#single line statement with multiple variables
+print()
+bdmonth, bdday, bdyear = 7, 2, 2005
+print("bdmonth =", bdmonth)
+print("bdday =", bdday)
+print("bdyear =", bdyear)
+print()
+j, e, n = 21, "Ytac", True
+print("j =", j)
+print("e =", e)
+print("n =", n)
